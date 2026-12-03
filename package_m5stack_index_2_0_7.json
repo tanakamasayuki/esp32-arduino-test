@@ -4218,6 +4218,68 @@
                     ]
                 },
                 {
+                    "name": "esp32c61-libs",
+                    "version": "3.3.10",
+                    "systems": [
+                        {
+                            "host": "i686-mingw32",
+                            "url": "https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/arduino/libs/m5stack-3.3.10/esp32c61-libs-3.3.10.zip",
+                            "archiveFileName": "esp32c61-libs-3.3.10.zip",
+                            "checksum": "SHA-256:ea9b5ffcc764d13b5c4a29dc243008dae739fbf7922bdcc2f707d58d5f693cd0",
+                            "size": "42659834"
+                        },
+                        {
+                            "host": "x86_64-mingw32",
+                            "url": "https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/arduino/libs/m5stack-3.3.10/esp32c61-libs-3.3.10.zip",
+                            "archiveFileName": "esp32c61-libs-3.3.10.zip",
+                            "checksum": "SHA-256:ea9b5ffcc764d13b5c4a29dc243008dae739fbf7922bdcc2f707d58d5f693cd0",
+                            "size": "42659834"
+                        },
+                        {
+                            "host": "arm64-apple-darwin",
+                            "url": "https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/arduino/libs/m5stack-3.3.10/esp32c61-libs-3.3.10.zip",
+                            "archiveFileName": "esp32c61-libs-3.3.10.zip",
+                            "checksum": "SHA-256:ea9b5ffcc764d13b5c4a29dc243008dae739fbf7922bdcc2f707d58d5f693cd0",
+                            "size": "42659834"
+                        },
+                        {
+                            "host": "x86_64-apple-darwin",
+                            "url": "https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/arduino/libs/m5stack-3.3.10/esp32c61-libs-3.3.10.zip",
+                            "archiveFileName": "esp32c61-libs-3.3.10.zip",
+                            "checksum": "SHA-256:ea9b5ffcc764d13b5c4a29dc243008dae739fbf7922bdcc2f707d58d5f693cd0",
+                            "size": "42659834"
+                        },
+                        {
+                            "host": "x86_64-pc-linux-gnu",
+                            "url": "https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/arduino/libs/m5stack-3.3.10/esp32c61-libs-3.3.10.zip",
+                            "archiveFileName": "esp32c61-libs-3.3.10.zip",
+                            "checksum": "SHA-256:ea9b5ffcc764d13b5c4a29dc243008dae739fbf7922bdcc2f707d58d5f693cd0",
+                            "size": "42659834"
+                        },
+                        {
+                            "host": "i686-pc-linux-gnu",
+                            "url": "https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/arduino/libs/m5stack-3.3.10/esp32c61-libs-3.3.10.zip",
+                            "archiveFileName": "esp32c61-libs-3.3.10.zip",
+                            "checksum": "SHA-256:ea9b5ffcc764d13b5c4a29dc243008dae739fbf7922bdcc2f707d58d5f693cd0",
+                            "size": "42659834"
+                        },
+                        {
+                            "host": "aarch64-linux-gnu",
+                            "url": "https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/arduino/libs/m5stack-3.3.10/esp32c61-libs-3.3.10.zip",
+                            "archiveFileName": "esp32c61-libs-3.3.10.zip",
+                            "checksum": "SHA-256:ea9b5ffcc764d13b5c4a29dc243008dae739fbf7922bdcc2f707d58d5f693cd0",
+                            "size": "42659834"
+                        },
+                        {
+                            "host": "arm-linux-gnueabihf",
+                            "url": "https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/arduino/libs/m5stack-3.3.10/esp32c61-libs-3.3.10.zip",
+                            "archiveFileName": "esp32c61-libs-3.3.10.zip",
+                            "checksum": "SHA-256:ea9b5ffcc764d13b5c4a29dc243008dae739fbf7922bdcc2f707d58d5f693cd0",
+                            "size": "42659834"
+                        }
+                    ]
+                },
+                {
                     "name": "esp32h2-libs",
                     "version": "3.3.10",
                     "systems": [
